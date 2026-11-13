@@ -408,7 +408,7 @@ vim.keymap.set({ "n", "v", "i" }, "<C-z>", function()
   local fileName = vim.fn.expand("%:t") -- Gets the name of the file
   local goProjectPath = filePath:gsub("^~/", ""):gsub("/[^/]+$", "") -- Removes the ~/ at the start and the filename at the end
   -- Add .com to github and insert username
-  goProjectPath = goProjectPath:gsub("github", "github.com/linkarzu")
+  goProjectPath = goProjectPath:gsub("github", "github.com/hyemin916")
   -- Add "go mod init" to the beginning
   goProjectPath = "go mod init " .. goProjectPath
   local lineToInsert = "Filename: " .. filePath
@@ -1555,7 +1555,7 @@ local function create_daily_note(date_line)
     return
   end
   local month_abbr = os.date("%b", os.time({ year = year, month = month, day = day }))
-  local note_dir = string.format("%s/github/obsidian_main/250-daily/%s/%s-%s", home, year, month, month_abbr)
+  local note_dir = string.format("%s/DocumentsLocal/hyemin_vault/250-daily/%s/%s-%s", home, year, month, month_abbr)
   local note_name = string.format("%s-%s-%s-%s.md", year, month, day, weekday)
   local full_path = note_dir .. "/" .. note_name
   -- Check if the directory exists, if not, create it
