@@ -1,9 +1,11 @@
+local vault = vim.fn.expand("~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Hyemin")
+
 return {
   "epwalsh/obsidian.nvim",
   version = "*", -- recommended, use latest release instead of latest commit
   lazy = false, -- lazy loading을 비활성화하여 즉시 로드
   -- Load only when the vault exists, otherwise setup fails on every startup
-  cond = vim.fn.isdirectory("/Users/hyemin/DocumentsLocal/hyemin_vault") == 1,
+  cond = vim.fn.isdirectory(vault) == 1,
   -- ft = "markdown", -- ft 조건 제거
   -- Replace the above line with this if you only want to load obsidian.nvim for markdown files in your vault:
   -- event = {
@@ -22,8 +24,8 @@ return {
   opts = {
     workspaces = {
       {
-        name = "hyemin_vault",
-        path = "/Users/hyemin/DocumentsLocal/hyemin_vault",
+        name = "Hyemin",
+        path = vault,
       },
     },
     use_default_keymaps = false,
@@ -32,7 +34,7 @@ return {
     daily_notes = {
       -- Optional, if you keep daily notes in a separate directory.
       -- Optional, if you want to change the date format for the ID of daily notes.
-      folder = "notes/dailies",
+      folder = "1. Daily", -- same as the Obsidian periodic-notes setting
       date_format = "%Y-%m-%d",
       -- Optional, if you want to change the date format of the default alias of daily notes.
       alias_format = "%B %-d, %Y",
@@ -164,8 +166,8 @@ return {
 
     -- Optional, for templates (see below).
     templates = {
-      -- folder = "Template",
-      folder = "/Users/hyemin/DocumentsLocal/hyemin_vault/Template",
+      -- The vault has no template folder yet; create one and set it here, e.g.
+      -- folder = "Templates",
       -- date_format = "%Y-%m-%d",
       -- time_format = "%H:%M",
       -- -- A map for custom variables, the key should be the variable and the value a function
@@ -289,7 +291,7 @@ return {
       -- If this is a relative path it will be interpreted as relative to the vault root.
       -- You can always override this per image by passing a full path to the command instead of just a filename.
       -- img_folder = "assets/imgs", -- This is the default
-      img_folder = "ATTACHMENTS", -- This is the default
+      img_folder = "Attached file", -- same as attachmentFolderPath in Obsidian
       -- A function that determines the text to insert in the note when pasting an image.
       -- It takes two arguments, the `obsidian.Client` and an `obsidian.Path` to the image file.
       -- This is the default implementation.

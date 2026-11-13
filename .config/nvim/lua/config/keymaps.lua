@@ -1555,8 +1555,8 @@ local function create_daily_note(date_line)
     return
   end
   local month_abbr = os.date("%b", os.time({ year = year, month = month, day = day }))
-  local note_dir = string.format("%s/DocumentsLocal/hyemin_vault/250-daily/%s/%s-%s", home, year, month, month_abbr)
-  local note_name = string.format("%s-%s-%s-%s.md", year, month, day, weekday)
+  local note_dir = home .. "/Library/Mobile Documents/iCloud~md~obsidian/Documents/Hyemin/1. Daily"
+  local note_name = string.format("%s-%s-%s.md", year, month, day)
   local full_path = note_dir .. "/" .. note_name
   -- Check if the directory exists, if not, create it
   vim.fn.mkdir(note_dir, "p")
