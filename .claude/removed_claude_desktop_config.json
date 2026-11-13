@@ -24,7 +24,7 @@
       "command": "uv",
       "args": [
         "--directory",
-        "/Users/msbaek/git/lib/things-mcp/",
+        "/Users/hyemin/git/lib/things-mcp/",
         "run",
         "things_server.py"
       ]

@@ -70,5 +70,5 @@ token_count_estimator: TIKTOKEN_GPT4O
 # instruct Serena to activate the project by its path for first-time activation.
 # NOTE: Make sure there are no name collisions in the names of registered projects.
 projects:
-- /Users/msbaek/DocumentsLocal/msbaek_vault
-- /Users/msbaek/git/kt4u/ktown4u-java
+- /Users/hyemin/DocumentsLocal/hyemin_vault
+- /Users/hyemin/git/kt4u/ktown4u-java

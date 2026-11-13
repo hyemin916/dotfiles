@@ -129,14 +129,14 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 # Added by LM Studio CLI (lms)
-# export PATH="$PATH:/Users/msbaek/.cache/lm-studio/bin"
+# export PATH="$PATH:/Users/hyemin/.cache/lm-studio/bin"
 
 # Add JBang to environment
 alias j!=jbang
 export PATH="$HOME/.jbang/bin:$PATH"
 
 # bun completions (commented out to use npm global claude)
-# [ -s "/Users/msbaek/.bun/_bun" ] && source "/Users/msbaek/.bun/_bun"
+# [ -s "/Users/hyemin/.bun/_bun" ] && source "/Users/hyemin/.bun/_bun"
 
 # bun (commented out to use npm global claude)
 # export BUN_INSTALL="$HOME/.bun"
@@ -177,3 +177,14 @@ export PATH="/opt/homebrew/lib/ruby/gems/4.0.0/bin:$PATH"
 export PATH="/opt/homebrew/lib/ruby/gems/4.0.0/bin:$PATH"
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+
+# bun completions
+[ -s "/Users/hyemin/.bun/_bun" ] && source "/Users/hyemin/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

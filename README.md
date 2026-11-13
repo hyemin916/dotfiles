@@ -25,6 +25,6 @@ rm -rf .config/nvim/.git
 
 First, check out the dotfiles repo in your $HOME directory using git
 
-`git clone git@github.com/msbaek/dotfiles.git ~/dotfiles` `$ cd dotfiles`
+`git clone git@github.com/hyemin916/dotfiles.git ~/dotfiles` `$ cd dotfiles`
 
 then use GNU stow to create symlinks `$ stow .`
