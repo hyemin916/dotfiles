@@ -2,6 +2,8 @@ return {
   "epwalsh/obsidian.nvim",
   version = "*", -- recommended, use latest release instead of latest commit
   lazy = false, -- lazy loading을 비활성화하여 즉시 로드
+  -- Load only when the vault exists, otherwise setup fails on every startup
+  cond = vim.fn.isdirectory("/Users/hyemin/DocumentsLocal/hyemin_vault") == 1,
   -- ft = "markdown", -- ft 조건 제거
   -- Replace the above line with this if you only want to load obsidian.nvim for markdown files in your vault:
   -- event = {
@@ -20,8 +22,8 @@ return {
   opts = {
     workspaces = {
       {
-        name = "msbaek_vault",
-        path = "/Users/msbaek/DocumentsLocal/msbaek_vault",
+        name = "hyemin_vault",
+        path = "/Users/hyemin/DocumentsLocal/hyemin_vault",
       },
     },
     use_default_keymaps = false,
@@ -163,7 +165,7 @@ return {
     -- Optional, for templates (see below).
     templates = {
       -- folder = "Template",
-      folder = "/Users/msbaek/DocumentsLocal/msbaek_vault/Template",
+      folder = "/Users/hyemin/DocumentsLocal/hyemin_vault/Template",
       -- date_format = "%Y-%m-%d",
       -- time_format = "%H:%M",
       -- -- A map for custom variables, the key should be the variable and the value a function
