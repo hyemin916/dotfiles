@@ -146,3 +146,6 @@ vim.opt.guicursor = "n-v-c-sm:block,i-ci-ve:ver25,r-cr-o:hor20,a:blinkwait700-bl
 vim.g.mkdp_markdown_css = vim.fn.expand("~/.config/nvim/markdown.css")
 vim.g.mkdp_highlight_css = vim.fn.expand("~/.config/nvim/highlight.css")
 vim.g.mkdp_theme = "none" -- 기본 테마 비활성화m
+
+-- Light background to match Ghostty One Light theme
+vim.opt.background = "light"
