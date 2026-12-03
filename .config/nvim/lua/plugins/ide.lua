@@ -9,12 +9,16 @@ return {
     opts = {
       servers = {
         buf_ls = {},
+        -- Kotlin: use JetBrains' official kotlin-lsp instead of the
+        -- unmaintained fwcd kotlin-language-server (Gradle import kept failing)
+        kotlin_language_server = { enabled = false },
+        kotlin_lsp = {},
       },
     },
   },
   {
     "mason-org/mason.nvim",
-    opts = { ensure_installed = { "buf" } },
+    opts = { ensure_installed = { "buf", "kotlin-lsp" } },
   },
   {
     "nvim-treesitter/nvim-treesitter",
