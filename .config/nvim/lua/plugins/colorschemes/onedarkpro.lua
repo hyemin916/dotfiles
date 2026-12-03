@@ -34,6 +34,13 @@ return {
       -- Same selection color as Ghostty
       Visual = { bg = "#bfceff" },
 
+      -- Noice mini messages / LSP progress (bottom right): solid box, dark text
+      NoiceMini = { fg = ij.text, bg = "#e9e9eb" },
+      NoiceMiniBorder = { fg = "#a0a1a7", bg = "#e9e9eb" },
+      NoiceLspProgressTitle = { fg = "#4f525e" },
+      NoiceLspProgressClient = { fg = ij.func, bold = true },
+      NoiceLspProgressSpinner = { fg = ij.keyword },
+
       -- Base
       Normal = { fg = ij.text, bg = "#fafafa" },
       Identifier = { fg = ij.text },

@@ -43,6 +43,12 @@ return {
             -- Aligns messages to the far right
             col = "100%",
           },
+          -- Solid box so messages/LSP progress are readable on a light background
+          border = { style = "rounded", padding = { 0, 1 } },
+          win_options = {
+            winblend = 0,
+            winhighlight = { Normal = "NoiceMini", FloatBorder = "NoiceMiniBorder" },
+          },
         },
       },
     },
