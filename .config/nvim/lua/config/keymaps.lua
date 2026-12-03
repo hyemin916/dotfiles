@@ -235,8 +235,9 @@ end, { desc = "[P]Copy selection formatted with Prettier", noremap = true, silen
 -- vim.keymap.set("n", "gj", "<C-d>zz", { desc = "[P]Go down a half screen" })
 
 -- When jumping with ctrl+d and u the cursors stays in the middle
-vim.keymap.set("n", "<C-d>", "<C-d>zz")
-vim.keymap.set("n", "<c-u>", "<c-u>zz")
+-- Disabled: the extra zz redraw made <C-d>/<C-u> lag
+-- vim.keymap.set("n", "<C-d>", "<C-d>zz")
+-- vim.keymap.set("n", "<c-u>", "<c-u>zz")
 
 -- Move lines up and down in visual mode
 -- vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv", { desc = "[P]Move line down in visual mode" })

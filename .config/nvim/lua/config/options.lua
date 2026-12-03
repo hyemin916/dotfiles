@@ -149,3 +149,6 @@ vim.g.mkdp_theme = "none" -- 기본 테마 비활성화m
 
 -- Light background to match Ghostty One Light theme
 vim.opt.background = "light"
+
+-- Plain line numbers: relative numbers redraw every line on each move (slow scroll)
+vim.opt.relativenumber = false
