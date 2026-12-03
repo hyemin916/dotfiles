@@ -1905,3 +1905,6 @@ vim.keymap.set("n", "k", "gk")
 -- ObsidianTomorrow
 -- ObsidianYesterday
 -- ObsidianWorkspace
+
+-- Keymaps ported from ~/.ideavimrc
+require("config.ideavim")
