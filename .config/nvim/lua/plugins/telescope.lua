@@ -70,6 +70,16 @@ return {
       -- { "<leader>fF", LazyVim.pick("auto"), desc = "Find Files (cwd)" },
       --
       { "<leader>fF", "<cmd>Telescope frecency theme=ivy<cr>", desc = "Find Files" },
+      {
+        "<leader>fj",
+        function()
+          require("telescope.builtin").find_files(require("telescope.themes").get_ivy({
+            prompt_title = "Find Java Files",
+            find_command = { "rg", "--files", "--sortr=modified", "--glob", "*.java" },
+          }))
+        end,
+        desc = "Find Java Files",
+      },
       -- {
       --   "<leader>ff",
       --   "<cmd>Telescope frecency workspace=CWD path_display={'shorten'} theme=ivy<cr>",
